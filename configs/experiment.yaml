@@ -1,0 +1,22 @@
+total_steps: 500000
+n_rollout_steps: 2048
+ppo_epochs: 10
+batch_size: 64
+lr: 0.0003
+gamma: 0.99
+gae_lambda: 0.95
+clip_eps: 0.2
+vf_coef: 0.5
+ent_coef: 0.01
+convergence_threshold: -0.5
+convergence_window: 20
+perturbation_trials: 20
+seeds: [0, 1, 2, 3, 4]
+reward_types: [distance, energy, sparse, shaped_sparse]
+integrator: rk4
+rk4_substeps: 4
+rk4_dt: 0.005
+underactuation_ratio: 6
+n_state_dims: 6
+n_action_dims: 1
+system_description: 'Underactuated triple inverted pendulum — 1D torque controls 6D state'
